@@ -28,4 +28,4 @@ Whether you want to build simple indicators or orchestrate advanced multi-asset 
 Ready to start building and testing your trading bots? Head over to the releases page to download the latest version of the platform:
 
 👉 **[Download from Releases](../../releases)**
-          
+           
